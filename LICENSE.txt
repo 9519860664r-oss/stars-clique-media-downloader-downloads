@@ -1,0 +1,22 @@
+STARS CLIQUE MEDIA DOWNLOADER
+Public Binary License 1.0
+
+Copyright (c) 2026 Stars Clique. All rights reserved.
+
+You may download, install and run the unmodified Windows application at no
+charge for personal, noncommercial use. You may share a link to its official
+download page:
+https://github.com/9519860664r-oss/stars-clique-media-downloader-downloads
+
+You need prior written permission from Stars Clique to modify the application,
+use it commercially, redistribute the installer or application files, or
+publish derivative versions. If Stars Clique authorizes redistribution,
+retain all copyright and license notices, credit Stars Clique, and include
+a link to the official download page.
+
+This license covers the proprietary application and official documentation.
+Third-party components retain their own licenses and all rights granted by
+those licenses. Rights and exceptions provided by applicable law are unaffected.
+
+THE APPLICATION IS PROVIDED AS IS, WITHOUT WARRANTIES OF ANY KIND, TO THE
+MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW.
