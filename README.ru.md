@@ -6,7 +6,7 @@
 Перетащите файл с компьютера в то же окно, чтобы его конвертировать.
 Бесплатно для личного использования на Windows.
 
-[Скачать установщик RU](https://github.com/9519860664r-oss/stars-clique-media-downloader-downloads/releases/download/v3.0.0-preview.11/Stars-Clique-Media-Downloader-3.0.0-preview.11-RU-Setup.exe) · [Иллюстрированный мануал (PDF)](https://github.com/9519860664r-oss/stars-clique-media-downloader-downloads/releases/download/v3.0.0-preview.11/Stars-Clique-User-Guide-RU.pdf) · [English](README.md)
+[Скачать установщик RU](https://github.com/9519860664r-oss/stars-clique-media-downloader-downloads/releases/download/v3.0.0-preview.14/Stars-Clique-Media-Downloader-3.0.0-preview.14-RU-Setup.exe) · [Иллюстрированный мануал (PDF)](https://github.com/9519860664r-oss/stars-clique-media-downloader-downloads/releases/download/v3.0.0-preview.14/Stars-Clique-User-Guide-RU.pdf) · [English](README.md)
 
 ![Stars Clique в режиме скачивания по ссылке](images/download-ru.png)
 
@@ -14,13 +14,20 @@
 
 | Формат | Что сохраняется |
 | --- | --- |
-| **MP3** | 320 кбит/с из лучшего доступного аудио. Название, исполнитель и встроенная обложка, если их передаёт источник. |
+| **MP3** | 128–320 кбит/с из лучшего доступного аудио. Название, исполнитель и встроенная обложка, если их передаёт источник. |
 | **WAV** | Звук с доступными тегами и обложка отдельным JPG. |
 | **MP4** | Видео со звуком, проверенное через ffprobe. |
 
 Вставьте ссылку, выберите формат и нажмите **Скачать**. В главном окне есть
 плейлист, переключатель обложки, выбор папки, прогресс, лог и отмена. Меню
 **Аккаунты** открывает отдельный профиль Edge для доступных вам публикаций.
+
+ПКМ по формату или шестерёнка открывают настройки под кнопками. Для WAV
+можно выбрать PCM или 32-bit float и частоту дискретизации, для MP3 — битрейт,
+для MP4 — предел разрешения и H.264 + AAC. Программа запоминает параметры
+для скачивания и конвертации.
+
+![Выбор разрядности и частоты дискретизации WAV в панели настроек](images/settings-ru.png)
 
 Для конвертации перетащите локальный файл или нажмите **Файл**. На скриншоте
 из MP4 извлекается WAV, а кнопка исходного формата приглушена.
@@ -32,7 +39,7 @@
 Для Windows 10 или 11 (x64). Во время установки нужен интернет. Установщик
 скачивает FFmpeg и Deno из официальных источников, проверяет их SHA-256 и
 создаёт ярлык в меню «Пуск». Цифровой подписи пока нет.
-[Релиз и контрольные суммы](https://github.com/9519860664r-oss/stars-clique-media-downloader-downloads/releases/tag/v3.0.0-preview.11).
+[Релиз и контрольные суммы](https://github.com/9519860664r-oss/stars-clique-media-downloader-downloads/releases/tag/v3.0.0-preview.14).
 
 Скачивайте материалы, которые вам разрешено сохранять. Приложение доступно
 для личного и некоммерческого использования по [лицензии Stars Clique](LICENSE.txt).
